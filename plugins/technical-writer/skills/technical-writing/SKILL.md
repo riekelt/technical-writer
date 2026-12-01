@@ -7,7 +7,7 @@ description: Use when writing, restructuring, or revising any technical document
 
 ## Overview
 
-House style for technical documents. The rules are in English; documents keep their own language: a Dutch document is written and reviewed in Dutch. The structural and truth rules apply in any language; the vocabulary lists in `references/style.md` are English-specific and other languages carry their own. Core principle: **a document states current, verified behavior, conclusion first, with every claim traceable to a source, and every fact living in exactly one place.** A thin document beats an overstated one.
+House style for technical documents. The rules are in English; documents keep their own language: a document in another language is written and reviewed in that language. The structural and truth rules apply in any language; the vocabulary lists in `references/style.md` are English-specific and other languages carry their own. Core principle: **a document states current, verified behavior, conclusion first, with every claim traceable to a source, and every fact living in exactly one place.** A thin document beats an overstated one.
 
 These rules govern documents, not chat replies. Length and section rules apply to running prose, not to reference lists like this file.
 
