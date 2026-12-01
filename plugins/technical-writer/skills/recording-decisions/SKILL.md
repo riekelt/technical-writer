@@ -1,6 +1,6 @@
 ---
 name: recording-decisions
-description: Use when a decision needs recording - an ADR, a decision log entry, or when someone asks to write down why something was chosen, rejected, or superseded. Encodes the ADR and decision-log formats. Use whenever a choice was made that would otherwise live only in chat, even if nobody says "ADR".
+description: "Load when a decision already made needs a durable record: an ADR, a decision log entry, why one option beat the alternatives, or a reversal of an earlier decision. Not for a choice still under debate. Builds on technical-writing: load both."
 ---
 
 # Recording decisions

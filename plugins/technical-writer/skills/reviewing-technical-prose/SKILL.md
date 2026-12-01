@@ -1,6 +1,6 @@
 ---
 name: reviewing-technical-prose
-description: Use when reviewing, rewriting, or editing someone else's technical text, when writing a review report on a document, or as the final check before delivering any document. Encodes the severity mapping, the findings format, the what-not-to-flag list, and the delivery checklist. Use before any document ships, even when it looks fine.
+description: "Load to review, critique, give feedback on, edit, or rewrite existing technical text of any length, including documentation in a pull request, and as the final check before a document ships. Not for reviewing code. Builds on technical-writing: load both."
 ---
 
 # Reviewing technical prose

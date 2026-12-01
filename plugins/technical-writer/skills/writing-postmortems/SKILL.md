@@ -1,6 +1,6 @@
 ---
 name: writing-postmortems
-description: Use when writing a postmortem, incident report, or root-cause analysis after an outage, a defect that reached users, a data issue, or a near miss - or when turning an incident channel, alert log, or war-room thread into a durable document. Encodes the blameless framing, the evidence-only timeline, contributing factors, and owned action items. Use whenever something broke and the write-up must outlive the incident.
+description: "Load when writing a postmortem, incident report, or root-cause analysis after an outage, a defect that reached users, a data issue, or a near miss, including one built from incident chat and logs. Builds on technical-writing: load both."
 ---
 
 # Writing postmortems

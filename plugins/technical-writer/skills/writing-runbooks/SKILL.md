@@ -1,6 +1,6 @@
 ---
 name: writing-runbooks
-description: Use when writing operational documentation - runbooks, setup guides, release procedures, migration guides, deprecation guides, troubleshooting entries, or any ordered procedure someone will execute under time pressure. Encodes the runbook skeleton, the risk legend, the symptom-first troubleshooting format, and the migration-guide rules (mapping table, mandatory rollback, deprecation dates, built-in expiry). Use whenever someone will execute the text, even if it is called a "guide" or "setup notes".
+description: "Load when writing anything a person will carry out step by step: runbooks, setup and release procedures, migration or deprecation guides, troubleshooting entries, or operational checklists. Builds on technical-writing: load both."
 ---
 
 # Writing runbooks

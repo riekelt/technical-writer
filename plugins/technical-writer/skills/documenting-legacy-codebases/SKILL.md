@@ -1,6 +1,6 @@
 ---
 name: documenting-legacy-codebases
-description: Use when documenting an existing codebase whose documentation is missing, stale, or untrusted - an inherited system, a legacy application, a repo where the docs lie - or when regrounding a documentation tree against the code, or when someone asks what a system actually does. Encodes the survey-first inventory, the writer-side evidence hierarchy, depth-per-surface rules, the refactor test, dead-or-alive proofs, the quirks-and-findings split, the coverage ledger, the parallel campaign, and the docs-tree skeleton. Use whenever documentation must be reconstructed from the code rather than written alongside a change.
+description: "Load when documentation must be rebuilt from the code of an existing system: an inherited codebase, missing or stale docs, or writing up what a system really does. Not for documenting a change in progress. Builds on technical-writing: load both."
 ---
 
 # Documenting legacy codebases

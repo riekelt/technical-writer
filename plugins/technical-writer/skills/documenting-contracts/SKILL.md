@@ -1,6 +1,6 @@
 ---
 name: documenting-contracts
-description: Use when documenting an HTTP API, message payloads, queue contracts, DTOs, file formats, or webhooks - or when writing the api-reference of a legacy campaign, or when callers keep asking what a field means or which errors an endpoint returns. Encodes the four detail levels, the DTO-first catalog, wire types with source anchors, the generated-spec one-home rule, and omitted-versus-null semantics. Use whenever a machine interface needs documenting for its callers, even if nobody says "API docs".
+description: "Load when documenting an interface other systems depend on: HTTP or RPC endpoints, webhooks, event and message payloads, or file formats, for the callers who integrate with it. Not for internal code interfaces. Builds on technical-writing: load both."
 ---
 
 # Documenting contracts

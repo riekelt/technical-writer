@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: Use when writing, restructuring, or revising any technical document - specs, design docs, READMEs, reference documentation, plans, reports - or any prose that must survive being read twice by someone in a hurry. Encodes the house style, the truth and sourcing rules, and the banned-constructions list. Use whenever you produce repository-bound text longer than a paragraph, even if nobody says "document". Foundation for the sibling document-type skills.
+description: "Load for any technical writing, editing, or review: READMEs, guides, specs, design docs, decision records, runbooks, postmortems, changelogs, tickets, API references, diagrams. When a narrower skill also matches, load both: it builds on this one's rules. Not for code, commit messages, chat replies, or marketing copy."
 ---
 
 # Technical writing

@@ -72,8 +72,12 @@ test('skill frontmatter is structurally valid', () => {
     const text = readFileSync(file, 'utf8');
     const frontmatter = text.match(/^---\n([\s\S]*?)\n---/);
     assert.ok(frontmatter, `${relative(root, file)} has YAML frontmatter`);
-    assert.match(frontmatter[1], /^name: [a-z0-9-]+$/m);
-    assert.match(frontmatter[1], /^description: Use when .+$/m);
+    const name = frontmatter[1].match(/^name: ([a-z0-9-]+)$/m);
+    assert.ok(name, `${relative(root, file)} has a name`);
+    assert.match(frontmatter[1], /^description: "Load .+"$/m);
+    if (name[1] !== 'technical-writing') {
+      assert.match(frontmatter[1], /Builds on technical-writing: load both\."$/m, `${name[1]} names its foundation`);
+    }
   }
 });
 

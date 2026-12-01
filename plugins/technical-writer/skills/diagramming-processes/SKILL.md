@@ -1,6 +1,6 @@
 ---
 name: diagramming-processes
-description: Use when a business process, workflow, lifecycle, or interaction between systems needs a diagram - a flow that prose serializes badly, a state machine, a message sequence, an enterprise process map - or when drawing the process documentation of a legacy campaign. Encodes diagrams-as-source, the notation ladder from ArchiMate to PlantUML, the kind-per-question table, behavior-level participants, the diagram index, and the same-change maintenance rule. Use whenever a document needs a graph rather than more paragraphs, even if nobody says "PlantUML".
+description: "Load when a document needs a diagram of behavior: a workflow or business process, a lifecycle or state machine, or the messages exchanged between systems. Builds on technical-writing: load both."
 ---
 
 # Diagramming processes
