@@ -1,3 +1,17 @@
+# [1.9.0](https://github.com/riekelt/technical-writer/compare/v1.8.4...v1.9.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* every skill loads beside technical-writing, and commit messages are out of scope ([6cf36da](https://github.com/riekelt/technical-writer/commit/6cf36da54401d96bc1fc117d4d58519e03a8eadf))
+* the rules about documents in other languages name no language ([2636ffa](https://github.com/riekelt/technical-writer/commit/2636ffae79bf69123dbfe5fc4e8279114e5e201e))
+* two evidence rules say why the evidence goes stale ([5c56861](https://github.com/riekelt/technical-writer/commit/5c5686157205b096b8a4f15d47e89aa63a7ea2e4))
+
+
+### Features
+
+* figurative language is banned in technical documents ([13c0c37](https://github.com/riekelt/technical-writer/commit/13c0c3718056e58ed1d4c109270d54850c4cc498))
+
 ## [1.8.4](https://github.com/riekelt/technical-writer/compare/v1.8.3...v1.8.4) (2026-09-13)
 
 
