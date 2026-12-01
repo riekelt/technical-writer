@@ -47,7 +47,7 @@ When the source text asserts nothing recoverable (setups, glosses, meaning-sente
 
 ## Findings to leave alone
 
-The banned-constructions list proves nothing by itself; every pattern also occurs in good human writing. Flag only when several signs coincide in the same paragraph.
+The banned-constructions list proves nothing by itself; every pattern also occurs in good human writing. Flag only when several signs coincide in the same paragraph. Figurative language is the exception: flag every occurrence.
 
 - Polished grammar and consistent formatting.
 - One repeated sentence opening: fix only when the repetition adds nothing.
@@ -58,7 +58,7 @@ The banned-constructions list proves nothing by itself; every pattern also occur
 - Qualifiers that bound something: scope, assumptions, and safety or legal notes stay. Only the stacking goes.
 - A reference to the previous situation in a migration doc or release note: there the change IS the subject.
 - A quoted word: never rewrite inside a citation, a title, or an example that discusses the word.
-- Metaphor that explains: only the decoration around it goes.
+- A term of art that began as a metaphor (branch, pipeline, deadlock, memory leak): it is the thing's literal name, not figurative language.
 - Deliberate awkwardness: a clear fragment or lopsided sentence is not a defect merely because it could be polished.
 
 ## Review reports

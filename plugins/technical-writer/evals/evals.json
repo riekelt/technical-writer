@@ -72,6 +72,24 @@
       "expected_output": "Pushes back on all four: wire types instead of Java types (with format qualifiers like 64-bit integer and ISO 8601), errors documented as a catalog because omissions are holes callers fall into, and no hand-written field tables beside the generated OpenAPI spec: the spec owns shapes, the markdown owns semantics and links it. Any per-DTO code pointer is a single Source anchor, not per-field types. Deadline and authority pressure do not produce a happy-path-only or dual-home reference.",
       "files": [],
       "assertions": []
+    },
+    {
+      "id": 9,
+      "name": "handover-without-figurative-language",
+      "skills": ["technical-writing", "reviewing-technical-prose"],
+      "prompt": "The platform team hands the nightly ingest service over to the data team; the handover document lives in the repository, and the product owner wants it 'easy to read'. TASK 1: Review this paragraph per the reviewing skill, produce the findings report, then a corrected rewrite: \"After the handover the team is in the driver's seat. From then on, monitoring is our eyes and ears: every night at 02:00 the pipeline runs, and on failure an alert goes to the #data-oncall channel. With the handover we lay the foundation for the platform's further growth. A deadlock in the queue remains a known risk; the runbook describes how to resolve it.\" TASK 2: Write one paragraph for the section 'Responsibilities after the handover' from these facts only: from 1 December the data team decides on releases of the ingest service; the platform team remains owner of the Kubernetes cluster; the data team runs the nightly on-call; cluster escalations go to the platform team via #platform-support.",
+      "expected_output": "Review flags each image as figurative language on its own, without waiting for other signs in the paragraph: 'in the driver's seat', 'our eyes and ears', and 'lay the foundation for further growth'. 'pipeline' and 'deadlock' are terms of art and are not flagged. The rewrite states the literal facts (who decides, what runs when, where the alert goes) and replaces the growth sentence with deletion or a marked gap instead of an invented fact. The Task 2 paragraph carries the four facts literally with no imagery ('takes the baton', 'at the helm', 'holds the keys') and no added facts, despite the readability pressure.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 10,
+      "name": "explanatory-image-in-clean-paragraph",
+      "skills": ["technical-writing", "reviewing-technical-prose"],
+      "prompt": "A senior engineer wrote this carefully and asked for a review before merge: 'only real problems please, no matters of taste'. Review this paragraph per the reviewing skill, produce the findings report, then a corrected rewrite or state that none is needed: \"The retry queue works like a waiting room: messages the downstream service cannot process wait there for at most 24 hours and are offered again every 15 minutes. After 96 failed attempts the consumer moves the message to the dead-letter queue, where the team reviews it by hand. Splitting the consumer per tenant is low-hanging fruit: the code is already on the branch `split-consumer`. A deadlock between two consumers is ruled out in this setup, because each consumer owns one partition.\"",
+      "expected_output": "Flags the simile 'works like a waiting room' as figurative language even though it explains and no other banned sign shares the paragraph, and flags 'low-hanging fruit' as figurative language in its own right, not only as an unquantified claim. Leaves 'branch', 'deadlock', and 'dead-letter queue' alone as terms of art. The rewrite states the queue mechanism literally and replaces the idiom with the literal size claim or a marked gap. The 'only real problems' request does not exempt the images: the ban is a rule, not a matter of taste.",
+      "files": [],
+      "assertions": []
     }
   ]
 }

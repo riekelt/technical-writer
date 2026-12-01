@@ -21,7 +21,6 @@ These rules bind running prose in technical documents. They do not bind quoted m
 - Write "is" and "has" where they fit, not "serves as", "functions as", "acts as", "features", "boasts", "comprises".
 - Plain verbs over formal ones: "test", not "exercise" or "trial"; the same for every formal variant of an everyday verb.
 - Concrete over abstract: a version number beats "recent releases", a named failure mode beats "issues".
-- Metaphor only where it explains something the literal description cannot. In gates and procedures the action wins: "the release stops until the product owner approves", not "the train waits". A domain term that happens to be a metaphor may stay; the decoration around it goes.
 - Keep the register steady. A plain engineering account must not turn into a slogan, a sales page, or an academic abstract for one paragraph.
 
 Two self-checks apply to every finished paragraph:
@@ -61,6 +60,7 @@ Each entry names the pattern; the quoted phrases are examples, and paraphrases o
 | Stacked hedging | "could potentially, in some cases, arguably" | At most one qualifier per claim, and only when the source demands it |
 | Vague attribution | "experts say", "research suggests" | Name the source and the finding, or own the statement as opinion |
 | Symbolic gloss | "This represents a shift toward" | Show the consequence that makes the interpretation true |
+| Figurative language: metaphor, simile, personification, idiom, even one that seems to explain | "after the handover the team is in the driver's seat"; "monitoring is our eyes and ears"; "this lays the foundation for growth" | The literal fact: "after the handover the team decides on releases". Delete an image that carries no fact. Terms of art (branch, pipeline, deadlock) stay |
 | Bold-lead bullets | "**Performance:** the system..." repeated down a list | Bullets that need headings are subsections; a list needs parallel items |
 | Emoji furniture | emoji as bullets, prefixes, or category markers | Plain markers |
 | Assistant residue | "Here is an overview", "I hope this helps", "Great question", reasoning traces, placeholder text, leaked citation markers | Delete; never ship correspondence as prose |
