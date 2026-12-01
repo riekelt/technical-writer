@@ -9,7 +9,7 @@
 - Print the command behind a count, and run it against committed state (HEAD), never the working tree. Say when a number was checked and that numbers drift.
 - Prefer primary sources. When official sources conflict, document the conflict and state which source wins and why; never silently pick the favorable value.
 - Unknowns stay explicitly unknown: "not stated by the vendor" means no public statement was found, not that the thing is absent. Define the placeholder's meaning for the reader.
-- Third-party behavior is perishable: any vendor, model, API, or library claim carries the date and commit at which it was observed. Prices, versions, and limits are always dated, never stated as permanent.
+- Third-party behavior changes without notice: any vendor, model, API, or library claim carries the date and commit at which it was observed. Prices, versions, and limits are always dated, never stated as permanent.
 - Date a claim once, next to the claim, not as freshness copy sprinkled through the document.
 
 ## Confidence labels

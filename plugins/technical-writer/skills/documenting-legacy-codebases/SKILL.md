@@ -44,7 +44,7 @@ What a claim may rest on before it is written, in descending order of trust. The
 
 1. **Code read at HEAD.** The source of truth for every descriptive claim.
 2. **Tests that cover the path.** A test names expected behavior and proves the code executes; reachability in production comes from the wiring proof under "Dead or alive".
-3. **Runtime evidence**, where it exists and reading it is safe: logs, database contents, live configuration. Date it; runtime evidence is perishable.
+3. **Runtime evidence**, where it exists and reading it is safe: logs, database contents, live configuration. Date it: logs rotate, data changes, and configuration gets edited, so it shows only the moment it was read.
 4. **Commit history.** Evidence for the historical document and for when behavior changed; never a substitute for reading the current code.
 5. **Names, comments, existing docs, and human memory.** Testimony: quote it, verify it, and only then repeat it. When a name contradicts the behavior, document the behavior and call out the contradiction; the reader who greps the name must land on the warning.
 
